@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С 8 Марта! 💐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌷 Создай поздравление 🌷</h1>
+        
+        <div class="input-group">
+            <input type="text" id="name" placeholder="Введите имя" value="Анна">
+            
+            <select id="role">
+                <option value="мама">Мама</option>
+                <option value="сестра">Сестра</option>
+                <option value="подруга">Подруга</option>
+                <option value="бабушка">Бабушка</option>
+                <option value="коллега">Коллега</option>
+            </select>
+            
+            <button onclick="generate()">Создать поздравление ✨</button>
+        </div>
+
+        <div id="output" class="output">
+            Нажми кнопку, чтобы создать поздравление
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
